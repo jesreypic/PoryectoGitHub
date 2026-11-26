@@ -5,6 +5,8 @@ public class GitHub {
 		
 		System.out.println("Hola mundo desde Eclipse");
 
+		System.out.println("Hola mundo desde la web");
+		
 		System.out.println("Versión 2");
 
 	}
